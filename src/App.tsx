@@ -1394,7 +1394,19 @@ function Landing({
   );
 }
 
+function toPlainObject(val: any): any {
+  if (val === null || val === undefined) return val;
+  if (typeof val !== "object") return val;
+  if (Array.isArray(val)) return val.map(toPlainObject);
+  const res: any = {};
+  for (const key of Object.keys(val)) {
+    res[key] = toPlainObject(val[key]);
+  }
+  return res;
+}
+
 function abiDecode(type: string, data: string) {
   // Kept local so the browser never trusts decoded payment fields; the contract verifies the original proof.
-  return AbiCoder.defaultAbiCoder().decode([type], data)[0];
+  const decoded = AbiCoder.defaultAbiCoder().decode([type], data)[0];
+  return toPlainObject(decoded);
 }
