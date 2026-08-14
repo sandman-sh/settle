@@ -53,6 +53,15 @@ const escrowAbi = [
   "function createEscrow(address beneficiary,uint256 xrpDrops,bytes32 destinationAddressHash,bytes32 paymentReference,uint64 deadline) payable returns (uint256)",
   "function releaseWithPaymentProof(uint256 escrowId,(bytes32[] merkleProof,(bytes32 attestationType,bytes32 sourceId,uint64 votingRound,uint64 lowestUsedTimestamp,(bytes32 transactionId,uint256 inUtxo,uint256 utxo) requestBody,(uint64 blockNumber,uint64 blockTimestamp,bytes32 sourceAddressHash,bytes32 sourceAddressesRoot,bytes32 receivingAddressHash,bytes32 intendedReceivingAddressHash,int256 spentAmount,int256 intendedSpentAmount,int256 receivedAmount,int256 intendedReceivedAmount,bytes32 standardPaymentReference,bool oneToOne,uint8 status) responseBody) data) proof)",
   "function refund(uint256 escrowId)",
+  "error InvalidAmount()",
+  "error InvalidDeadline()",
+  "error InvalidStatus()",
+  "error NotBeneficiary()",
+  "error PaymentMismatch()",
+  "error InvalidProof()",
+  "event EscrowCreated(uint256 indexed escrowId, address indexed creator, address indexed beneficiary, uint256 flareAmount, uint256 xrpDrops, uint64 deadline)",
+  "event EscrowReleased(uint256 indexed escrowId, bytes32 indexed xrplTransactionId, uint256 flareAmount)",
+  "event EscrowRefunded(uint256 indexed escrowId, uint256 flareAmount)",
 ];
 
 type Step = "create" | "pay" | "verify" | "release";
@@ -1396,10 +1405,18 @@ function Landing({
 
 function toPlainObject(val: any): any {
   if (val === null || val === undefined) return val;
-  if (typeof val !== "object") return val;
+  if (typeof val === "bigint" || typeof val === "string" || typeof val === "number" || typeof val === "boolean") return val;
   if (Array.isArray(val)) return val.map(toPlainObject);
+  // Ethers Result objects have both named keys and numeric indices.
+  // We need to keep only the named keys for struct encoding.
+  const keys = Object.keys(val).filter(k => !/^\d+$/.test(k));
+  if (keys.length === 0) {
+    // Pure numeric-keyed object (positional tuple) — convert to array
+    const numKeys = Object.keys(val).filter(k => /^\d+$/.test(k)).sort((a, b) => Number(a) - Number(b));
+    return numKeys.map(k => toPlainObject(val[k]));
+  }
   const res: any = {};
-  for (const key of Object.keys(val)) {
+  for (const key of keys) {
     res[key] = toPlainObject(val[key]);
   }
   return res;
