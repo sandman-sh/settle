@@ -1,0 +1,65 @@
+<svg width="1600" height="500" viewBox="0 0 1600 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">settle — XRP to Flare settlement</title>
+  <desc id="desc">A dark green-blue abstract network banner connecting XRP Ledger, Flare Data Connector, and Flare.</desc>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="30" x2="1490" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D171B"/>
+      <stop offset="0.55" stop-color="#132528"/>
+      <stop offset="1" stop-color="#1C322A"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E6FFAE"/>
+      <stop offset="1" stop-color="#8CCC58"/>
+    </linearGradient>
+    <linearGradient id="path" x1="360" y1="240" x2="1235" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78B8D9"/>
+      <stop offset="0.5" stop-color="#B7F16F"/>
+      <stop offset="1" stop-color="#D8F8A1"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#B2E7C0" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="500" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1598" height="498" rx="27" stroke="#CFFFA3" stroke-opacity="0.12"/>
+  <rect width="1600" height="500" rx="28" fill="url(#grid)"/>
+  <circle cx="1340" cy="30" r="250" fill="#9FE86C" fill-opacity="0.09"/>
+  <circle cx="150" cy="500" r="290" fill="#5AA6D7" fill-opacity="0.08"/>
+  <path d="M405 249C562 110 675 386 800 249C925 112 1036 386 1195 249" stroke="url(#path)" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 12" opacity="0.85"/>
+  <path d="M405 249C562 110 675 386 800 249C925 112 1036 386 1195 249" stroke="#C6F78C" stroke-opacity="0.22" stroke-width="18" filter="url(#glow)"/>
+  <circle cx="405" cy="249" r="8" fill="#79B9DC" filter="url(#glow)"/>
+  <circle cx="800" cy="249" r="8" fill="#B7F16F" filter="url(#glow)"/>
+  <circle cx="1195" cy="249" r="8" fill="#DFFFAD" filter="url(#glow)"/>
+  <g transform="translate(96 115)">
+    <rect width="254" height="178" rx="20" fill="#102126" fill-opacity="0.9" stroke="#A5D5E8" stroke-opacity="0.28"/>
+    <circle cx="46" cy="49" r="25" fill="#183B4D"/>
+    <path d="M34 49C34 42.4 39.4 37 46 37C52.6 37 58 42.4 58 49C58 55.6 52.6 61 46 61C39.4 61 34 55.6 34 49Z" stroke="#75B8DC" stroke-width="3"/>
+    <path d="M46 37V61M34 49H58" stroke="#75B8DC" stroke-width="2" opacity="0.65"/>
+    <text x="84" y="45" fill="#93C9E3" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">SOURCE RAIL</text>
+    <text x="31" y="111" fill="#F3FAF6" font-family="Arial, sans-serif" font-size="24" font-weight="700">XRP Ledger</text>
+    <text x="31" y="141" fill="#9BB0B2" font-family="Arial, sans-serif" font-size="13">Payment + MemoData</text>
+  </g>
+  <g transform="translate(673 115)">
+    <rect width="254" height="178" rx="20" fill="#132A25" fill-opacity="0.92" stroke="#C6F78C" stroke-opacity="0.32"/>
+    <circle cx="46" cy="49" r="25" fill="#2B4B2B"/>
+    <path d="M35 50L43 58L58 40" stroke="#C6F78C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="84" y="45" fill="#C6F78C" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">VERIFICATION</text>
+    <text x="31" y="111" fill="#F3FAF6" font-family="Arial, sans-serif" font-size="24" font-weight="700">Flare FDC</text>
+    <text x="31" y="141" fill="#A9C5A0" font-family="Arial, sans-serif" font-size="13">Attested payment proof</text>
+  </g>
+  <g transform="translate(1250 115)">
+    <rect width="254" height="178" rx="20" fill="#182D26" fill-opacity="0.92" stroke="#DFFFAD" stroke-opacity="0.32"/>
+    <circle cx="46" cy="49" r="25" fill="#314D29"/>
+    <path d="M34 50L44 36L58 61H42L51 47" stroke="#DFFFAD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="84" y="45" fill="#DFFFAD" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">SETTLEMENT</text>
+    <text x="31" y="111" fill="#F3FAF6" font-family="Arial, sans-serif" font-size="24" font-weight="700">Flare</text>
+    <text x="31" y="141" fill="#B4CCAA" font-family="Arial, sans-serif" font-size="13">Escrowed C2FLR release</text>
+  </g>
+  <text x="96" y="392" fill="#E8F8D4" font-family="Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1">settle</text>
+  <text x="98" y="428" fill="#A6BDB4" font-family="Arial, sans-serif" font-size="16">Pay on XRPL. Prove on Flare. Settle with confidence.</text>
+  <text x="1504" y="424" text-anchor="end" fill="#90AFA5" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">COSTON2 / XRPL TESTNET</text>
+</svg>

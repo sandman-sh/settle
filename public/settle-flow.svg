@@ -1,0 +1,52 @@
+<svg width="1600" height="460" viewBox="0 0 1600 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">settle transaction flow</title>
+  <desc id="desc">Four steps from creating a Flare escrow to sending XRP, retrieving a Flare Data Connector proof, and releasing C2FLR.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1600" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAF8"/>
+      <stop offset="1" stop-color="#EDF5EC"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="158" y1="247" x2="1440" y2="247" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89B7D9"/>
+      <stop offset="0.5" stop-color="#91C85D"/>
+      <stop offset="1" stop-color="#759A4A"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#789B7D" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="460" rx="24" fill="url(#surface)"/>
+  <rect width="1600" height="460" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1598" height="458" rx="23" stroke="#D7E4D8"/>
+  <text x="80" y="74" fill="#66766B" font-family="Arial, sans-serif" font-size="13" letter-spacing="2.4">THE SETTLEMENT LOOP</text>
+  <text x="80" y="115" fill="#1B2924" font-family="Arial, sans-serif" font-size="29" font-weight="700">A verifiable cross-chain escrow</text>
+  <path d="M160 246H1440" stroke="#D2E0D2" stroke-width="2"/>
+  <path d="M160 246H1440" stroke="url(#flow)" stroke-width="3" stroke-dasharray="8 12"/>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(80 166)">
+      <circle cx="80" cy="80" r="52" fill="#E6F1FB" stroke="#BBD5E8"/>
+      <text x="80" y="91" text-anchor="middle" fill="#397CB5" font-size="27" font-weight="700">01</text>
+      <text x="80" y="160" text-anchor="middle" fill="#1B2924" font-size="16" font-weight="700">Create escrow</text>
+      <text x="80" y="184" text-anchor="middle" fill="#718078" font-size="12">Lock C2FLR on Flare</text>
+    </g>
+    <g transform="translate(475 166)">
+      <circle cx="80" cy="80" r="52" fill="#E6F1FB" stroke="#BBD5E8"/>
+      <text x="80" y="91" text-anchor="middle" fill="#397CB5" font-size="27" font-weight="700">02</text>
+      <text x="80" y="160" text-anchor="middle" fill="#1B2924" font-size="16" font-weight="700">Pay XRP</text>
+      <text x="80" y="184" text-anchor="middle" fill="#718078" font-size="12">Exact amount + MemoData</text>
+    </g>
+    <g transform="translate(870 166)">
+      <circle cx="80" cy="80" r="52" fill="#EEF7E2" stroke="#C8DFAF"/>
+      <text x="80" y="91" text-anchor="middle" fill="#6E9945" font-size="27" font-weight="700">03</text>
+      <text x="80" y="160" text-anchor="middle" fill="#1B2924" font-size="16" font-weight="700">Verify with FDC</text>
+      <text x="80" y="184" text-anchor="middle" fill="#718078" font-size="12">Retrieve a Merkle proof</text>
+    </g>
+    <g transform="translate(1265 166)">
+      <circle cx="80" cy="80" r="52" fill="#EAF5DD" stroke="#C5DDA8"/>
+      <text x="80" y="91" text-anchor="middle" fill="#668C3C" font-size="27" font-weight="700">04</text>
+      <text x="80" y="160" text-anchor="middle" fill="#1B2924" font-size="16" font-weight="700">Release</text>
+      <text x="80" y="184" text-anchor="middle" fill="#718078" font-size="12">Contract pays beneficiary</text>
+    </g>
+  </g>
+  <circle cx="160" cy="246" r="6" fill="#8EBBDA"/><circle cx="555" cy="246" r="6" fill="#8EBBDA"/><circle cx="950" cy="246" r="6" fill="#91C85D"/><circle cx="1345" cy="246" r="6" fill="#759A4A"/>
+</svg>

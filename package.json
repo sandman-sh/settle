@@ -1,0 +1,41 @@
+{
+  "name": "xrpl-escrow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "server": "tsx server/index.ts",
+    "compile": "hardhat compile",
+    "deploy:coston2": "hardhat run scripts/deploy.cjs --network coston2"
+  },
+  "dependencies": {
+    "@crossmarkio/sdk": "^0.4.0",
+    "@flarenetwork/flare-periphery-contract-artifacts": "^0.1.40",
+    "@flarenetwork/flare-periphery-contracts": "0.1.37",
+    "@gemwallet/api": "^3.8.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@supabase/supabase-js": "^2.112.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.15.0",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xrpl": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "hardhat": "^2.22.18",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
